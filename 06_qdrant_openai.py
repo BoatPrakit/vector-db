@@ -7,7 +7,8 @@ import numpy
 
 texts = ["Hello world", "Vector!", "Hello Vector!"]
 
-client = QdrantClient(":memory:")
+# client = QdrantClient()
+client = QdrantClient(host="localhost", port=6333)
 ai_client = OpenAI(
     base_url=os.getenv("AZURE_OPENAI_ENDPOINT"),
     api_key=os.getenv("AZURE_OPENAI_KEY"),
