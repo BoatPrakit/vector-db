@@ -8,6 +8,7 @@ dependencies = [
     "chromadb>=1.0.17",
     "numpy>=2.3.2",
     "openai>=1.99.9",
+    "qdrant-client[fastembed]>=1.15.1",
     "sentence-transformers>=5.1.0",
     "sqlite-vec>=0.1.6",
 ]
